@@ -1,6 +1,7 @@
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import type { Metadata } from "next";
+import Script from "next/script";
 import { ThemeProvider } from "next-themes";
 import { Outfit } from "next/font/google";
 import "./globals.css";
@@ -46,6 +47,11 @@ export default function RootLayout({
 
         <Analytics />
         <SpeedInsights />
+        <Script
+          defer
+          src="https://analytics.roshanvrazak.co.uk/script.js"
+          data-website-id="43148edf-c49e-4848-a024-7f9933827ca3"
+        />
       </body>
     </html>
   );
