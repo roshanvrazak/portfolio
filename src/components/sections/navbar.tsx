@@ -24,6 +24,7 @@ export function Navbar() {
         <AnimatedText href="/#experience">Experience</AnimatedText>
         <AnimatedText href="/#projects">Projects</AnimatedText>
         <AnimatedText href="/#aboutme">About</AnimatedText>
+        <AnimatedText href="https://status.roshanvrazak.co.uk">Status</AnimatedText>
         <Magnetic>
           <Button
             variant="ghost"
