@@ -125,6 +125,46 @@ export const DATA = {
   } satisfies Record<string, IExperienceData>,
 
   PROJECTS: {
+    "DocIntel — Document Intelligence": {
+      SLUG: "docintel",
+      LIVE_PREVIEW: "https://rag.roshanvrazak.co.uk",
+      GITHUB: "https://github.com/roshanvrazak/DocIntel",
+      DESCRIPTION: [
+        "Document Intelligence: Built a multi-document RAG workspace for uploading PDFs, asking questions with source citations, and comparing or summarising documents.",
+        "Agent Workflows: Used LangGraph to route requests to specialised agents, with hybrid vector and full-text retrieval backed by PostgreSQL and pgvector.",
+        "Self-Hosted Delivery: Deployed the Docker Compose stack through Dokploy, with background ingestion via Celery and Redis and public access through Cloudflare Tunnel.",
+      ],
+      TECH_STACK: [
+        "React",
+        "FastAPI",
+        "LangGraph",
+        "pgvector",
+        "Celery",
+        "Redis",
+        "Dokploy",
+      ],
+      HIDDEN: false,
+    },
+    "InterviewPilot — Voice Practice Interviews": {
+      SLUG: "interviewpilot",
+      LIVE_PREVIEW: "https://voice.roshanvrazak.co.uk",
+      GITHUB: "https://github.com/roshanvrazak/InterviewPilot",
+      DESCRIPTION: [
+        "Voice Practice: Built an AI interview workspace with voice-based practice sessions, real-time transcription, and a microphone setup flow.",
+        "Actionable Feedback: Added post-interview scorecards and a Practice/Progress workspace to help candidates review feedback and prepare for their next session.",
+        "Self-Hosted Delivery: Deployed the React and FastAPI application through Dokploy with Docker Compose, publishing it through Cloudflare Tunnel.",
+      ],
+      TECH_STACK: [
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "WebSockets",
+        "Tailwind CSS",
+        "Docker",
+        "Dokploy",
+      ],
+      HIDDEN: false,
+    },
     "Unsheet — Spreadsheet Dashboards": {
       SLUG: "unsheet",
       LIVE_PREVIEW: "https://unsheet.netlify.app/",
