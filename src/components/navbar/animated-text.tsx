@@ -18,6 +18,8 @@ export const AnimatedText: React.FC<AnimatedTextProps> = ({
     return (
       <a
         href={href}
+        data-umami-event="navigation-click"
+        data-umami-event-section={children.toLowerCase()}
         className="rounded-lg text-sm sm:px-2 sm:py-1 sm:text-base"
       >
         {children}
@@ -29,6 +31,8 @@ export const AnimatedText: React.FC<AnimatedTextProps> = ({
       initial="initial"
       whileHover="hovered"
       href={href}
+      data-umami-event="navigation-click"
+      data-umami-event-section={children.toLowerCase()}
       className="relative block w-fit leading-[1.2rem] rounded-lg p-0 text-sm sm:text-base text-primary/90 whitespace-nowrap sm:px-2 sm:py-1"
     >
       <motion.div

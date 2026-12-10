@@ -4,7 +4,7 @@ export function Footer() {
     <footer className="site-footer">
       <div>
         <p>Have a role or project in mind?</p>
-        <a href="mailto:roshan.razak@outlook.com">roshan.razak@outlook.com</a>
+        <a href="mailto:roshan.razak@outlook.com" data-umami-event="email-click">roshan.razak@outlook.com</a>
       </div>
       <div className="footer-meta">
         <span>© {new Date().getFullYear()} Roshan Razak</span>

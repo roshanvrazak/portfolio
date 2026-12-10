@@ -18,7 +18,7 @@ export function Projects({
     <section id="projects" className="content-section">
       <div className="section-heading">
         <h2 className="section-title">Selected projects</h2>
-        <a href={all} target="_blank" rel="noopener noreferrer">
+        <a href={all} target="_blank" rel="noopener noreferrer" data-umami-event="all-projects-click">
           All on GitHub <ArrowUpRight size={14} aria-hidden="true" />
         </a>
       </div>
@@ -31,6 +31,8 @@ export function Projects({
                 {project.LIVE_PREVIEW && (
                   <a
                     href={project.LIVE_PREVIEW}
+                    data-umami-event="project-demo-click"
+                    data-umami-event-project={project.SLUG}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -40,6 +42,8 @@ export function Projects({
                 {project.GITHUB && (
                   <a
                     href={project.GITHUB}
+                    data-umami-event="project-source-click"
+                    data-umami-event-project={project.SLUG}
                     target="_blank"
                     rel="noopener noreferrer"
                   >

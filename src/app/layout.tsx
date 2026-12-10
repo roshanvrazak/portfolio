@@ -51,6 +51,9 @@ export default function RootLayout({
           defer
           src="https://analytics.roshanvrazak.co.uk/script.js"
           data-website-id="43148edf-c49e-4848-a024-7f9933827ca3"
+          data-domains="roshanvrazak.co.uk"
+          data-exclude-search="true"
+          data-exclude-hash="true"
         />
       </body>
     </html>

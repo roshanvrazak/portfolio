@@ -48,6 +48,20 @@ Welcome to my personal portfolio repository! This project showcases my work, ski
 │   └── lib                  # Utility functions
 ```
 
+## Analytics
+
+Self-hosted Umami tracks page visits on `roshanvrazak.co.uk`, excluding URL
+queries and fragments. Local development does not send analytics. Named events:
+
+- `project-demo-click` / `project-source-click` with the public project slug.
+- `all-projects-click`, `resume-click`, `linkedin-click`, `github-profile-click`.
+- `email-click` (no email address in event data).
+- `navigation-click` with the static navigation section name.
+
+Project events are present on both the homepage and individual project pages.
+DocIntel and InterviewPilot have separate Umami websites; this portfolio's
+tracker does not automatically follow visitors across those subdomains.
+
 ## 🌟 Features
 
 - **Dynamic Project Pages**: Uses Next.js dynamic routing for individual project pages.

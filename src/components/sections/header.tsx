@@ -26,7 +26,7 @@ export function Header({ data }: { data: Record<string, string> }) {
       >
         <Magnetic>
           <Button asChild size="lg" className="h-12 px-5 text-base">
-            <a href={data.RESUME} target="_blank" rel="noopener noreferrer">
+            <a href={data.RESUME} target="_blank" rel="noopener noreferrer" data-umami-event="resume-click">
               <FileText aria-hidden="true" /> View CV{" "}
               <ArrowUpRight aria-hidden="true" />
             </a>
@@ -34,21 +34,21 @@ export function Header({ data }: { data: Record<string, string> }) {
         </Magnetic>
         <Magnetic>
           <Button asChild variant="outline" className="h-12 px-4 text-base">
-            <a href={data.LINKEDIN} target="_blank" rel="noopener noreferrer">
+            <a href={data.LINKEDIN} target="_blank" rel="noopener noreferrer" data-umami-event="linkedin-click">
               <Linkedin aria-hidden="true" /> LinkedIn
             </a>
           </Button>
         </Magnetic>
         <Magnetic>
           <Button asChild variant="outline" className="h-12 px-4 text-base">
-            <a href={data.GITHUB} target="_blank" rel="noopener noreferrer">
+            <a href={data.GITHUB} target="_blank" rel="noopener noreferrer" data-umami-event="github-profile-click">
               <Github aria-hidden="true" /> GitHub
             </a>
           </Button>
         </Magnetic>
         <Magnetic>
           <Button asChild variant="ghost" className="h-12 px-4 text-base">
-            <a href={data.EMAIL}>
+            <a href={data.EMAIL} data-umami-event="email-click">
               <Mail aria-hidden="true" /> Email
             </a>
           </Button>
