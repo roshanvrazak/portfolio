@@ -51,30 +51,11 @@ export const DATA = {
   },
 
   EXPERIENCE: {
-    "Cawosh Ltd": {
-      WEBSITE: "https://cawosh.com",
-      POSITION: "Software Engineer / Technical Team Lead",
-      LOCATION: "London, United Kingdom · Full-time",
-      DURATION: "Aug 2024 – Sep 2026",
-      DESCRIPTION: [
-        "**Internal Platforms:** Connected project workflows through cloud services and APIs, providing a dependable foundation for internal tools and AI features.",
-        "**Document Processing:** Built a pipeline that converted PDFs and spreadsheets into validated, consistent data, handling approximately 5,000 documents each month.",
-        "**Technical Leadership:** Owned the roadmap across product and operations, translating team needs into priorities and guiding architecture, technical explorations, planning, and developer reviews.",
-        "**Reliable Delivery:** Maintained backend services with an emphasis on secure access, performance, and automated testing.",
-      ],
-      TECH_STACK: [
-        "Backend Services",
-        "APIs",
-        "Cloud Applications",
-        "Document Processing",
-        "Automated Testing",
-      ],
-    },
     "Xabium Software Solutions": {
       WEBSITE: "https://people.xabium.co.uk",
       POSITION: "Full Stack AI Engineer",
       LOCATION: "Remote, United Kingdom · Freelance",
-      DURATION: "Nov 2025 – Sep 2026",
+      DURATION: "Jan 2026 – Sep 2026",
       DESCRIPTION: [
         "**AI Workflows:** Delivered agents for the People platform to support multi-step tasks, including onboarding and employee dashboard interactions, using Claude, Antigravity, and custom skills.",
         "**Structured Generation:** Refined prompts, context limits, and examples to produce dependable UI structures for a no-code landing page builder and an internal HR application.",
@@ -89,6 +70,26 @@ export const DATA = {
         "AI Evaluation",
         "CodeRabbit",
         "Qodo",
+      ],
+    },
+    
+    "Cawosh Ltd": {
+      WEBSITE: "https://cawosh.com",
+      POSITION: "Software Engineer / Technical Team Lead",
+      LOCATION: "London, United Kingdom · Full-time",
+      DURATION: "Aug 2024 – Jan 2026",
+      DESCRIPTION: [
+        "**Internal Platforms:** Connected project workflows through cloud services and APIs, providing a dependable foundation for internal tools and AI features.",
+        "**Document Processing:** Built a pipeline that converted PDFs and spreadsheets into validated, consistent data, handling approximately 5,000 documents each month.",
+        "**Technical Leadership:** Owned the roadmap across product and operations, translating team needs into priorities and guiding architecture, technical explorations, planning, and developer reviews.",
+        "**Reliable Delivery:** Maintained backend services with an emphasis on secure access, performance, and automated testing.",
+      ],
+      TECH_STACK: [
+        "Backend Services",
+        "APIs",
+        "Cloud Applications",
+        "Document Processing",
+        "Automated Testing",
       ],
     },
     "Capgemini Technology Services": {
