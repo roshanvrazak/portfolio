@@ -73,6 +73,12 @@ then posts a GitHub-style push payload to Dokploy's private webhook. The
 Tailscale action logs the node out after the job. No public Dokploy port or
 GitHub webhook is needed. Actions are pinned to commit SHAs.
 
+`scripts/tailscale-key.mjs` exchanges the explicit OAuth Client ID and secret
+for an access token, then creates a single-use, preauthorized, ephemeral auth
+key tagged `tag:portfolio-deploy`, valid for 10 minutes. Only the masked auth key
+is passed to the Tailscale action; the OAuth secret is not used directly as a
+device auth key. Errors distinguish OAuth authentication from key/tag permissions.
+
 Required GitHub repository secrets:
 
 - `TS_OAUTH_CLIENT_ID` and `TS_OAUTH_SECRET`: Tailscale OAuth client with only

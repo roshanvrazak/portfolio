@@ -56,12 +56,15 @@ jobs:
               exit 1
             fi
           done
+      - name: Exchange OAuth credentials for a short-lived deployment key
+        env:
+          TS_OAUTH_CLIENT_ID: ${{ secrets.TS_OAUTH_CLIENT_ID }}
+          TS_OAUTH_SECRET: ${{ secrets.TS_OAUTH_SECRET }}
+        run: node scripts/tailscale-key.mjs
       - name: Connect to private deployment network
         uses: tailscale/github-action@064b10558093f38325e838ddea35486bdc6b1d5c # v4
         with:
-          oauth-client-id: ${{ secrets.TS_OAUTH_CLIENT_ID }}
-          oauth-secret: ${{ secrets.TS_OAUTH_SECRET }}
-          tags: tag:portfolio-deploy
+          authkey: ${{ env.TAILSCALE_AUTHKEY }}
       - name: Request Dokploy deployment
         env:
           DOKPLOY_WEBHOOK_URL: ${{ secrets.DOKPLOY_WEBHOOK_URL }}
