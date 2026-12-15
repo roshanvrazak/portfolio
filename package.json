@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint src scripts",
+    "test": "node --test scripts/*.test.mjs",
     "format": "prettier --write .",
     "typecheck": "tsc --noEmit -p tsconfig.json --composite false"
   },

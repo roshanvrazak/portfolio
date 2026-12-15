@@ -62,6 +62,42 @@ Project events are present on both the homepage and individual project pages.
 DocIntel and InterviewPilot have separate Umami websites; this portfolio's
 tracker does not automatically follow visitors across those subdomains.
 
+## Private deployments
+
+`.github/workflows/deploy.yml` runs lint, type checking, deployment-helper tests,
+and a production build for pull requests and pushes to `main`. Only `main` pushes
+and manual runs on `main` can request production deployment.
+
+The deployment job joins Tailscale as an ephemeral `tag:portfolio-deploy` node,
+then posts a GitHub-style push payload to Dokploy's private webhook. The
+Tailscale action logs the node out after the job. No public Dokploy port or
+GitHub webhook is needed. Actions are pinned to commit SHAs.
+
+Required GitHub repository secrets:
+
+- `TS_OAUTH_CLIENT_ID` and `TS_OAUTH_SECRET`: Tailscale OAuth client with only
+  **Auth Keys → Write**, scoped to `tag:portfolio-deploy`.
+- `DOKPLOY_WEBHOOK_URL`: the private application's deployment webhook; treat the
+  complete URL as a credential. Rotate it in Dokploy and update this secret if
+  exposed. Never commit it.
+
+The Tailscale policy must permit the deployment tag to reach only a1 TCP 3000;
+check for broader wildcard rules that would also grant access. The setup wizard
+for this installation is `/tmp/opencode/setup-portfolio-tailscale.sh` on the
+workstation (temporary, not part of the repository).
+
+A successful deployment job means **queued**, not build/rollout complete.
+Check the application's **Deployments** tab in Dokploy for the actual result.
+Dokploy builds the current `main` branch, so rapid pushes may coalesce to the
+latest commit. Workflow concurrency avoids simultaneous triggers but does not
+wait for Dokploy's asynchronous build. Roll back a bad release in Dokploy,
+then revert the offending Git commit before pushing again.
+
+Local checks: `npm run lint && npm run typecheck && npm test && npm run build`.
+Dependency vulnerability remediation is separate from this deployment setup;
+this workflow does not add an audit gate to an already vulnerable dependency
+tree or silently ignore audit failures.
+
 ## 🌟 Features
 
 - **Dynamic Project Pages**: Uses Next.js dynamic routing for individual project pages.
